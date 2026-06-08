@@ -55,4 +55,4 @@ This Privacy Policy may be updated from time to time.
 
 Developer: VIP Studio
 
-Email: TVOJ_EMAIL
+Email: appgarancije@gmail.com
